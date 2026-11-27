@@ -13,7 +13,6 @@ This repository contains the Practo application, a healthcare platform that conn
 - **Responsive Design**: Adapts to different screen sizes and devices
 - **Healthcare Services**: Comprehensive healthcare management system
 
-## Screenshots
 
 ### Web Version
 ![Web Version](Website.png)
